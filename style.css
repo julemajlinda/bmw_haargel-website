@@ -1,0 +1,1183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #262626;
+    overflow-x: hidden;
+}
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    z-index: 10;
+    background: transparent;
+}
+
+.brand-logo {
+    height: 50px;
+    width: auto;
+}
+
+.nav-right {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.nav-icon {
+    background: none;
+    border: none;
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+}
+
+.nav-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: #ffffff;
+    transition: fill 0.2s ease;
+}
+
+.nav-icon:hover svg {
+    fill: #1c6bba !important; /* !important erzwingt das Blau auch bei .nav-dark */
+}
+
+/* --- Hero Basis-Styles --- */
+.hero {
+    position: relative;
+    height: 55vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    overflow: hidden;
+}
+
+/* Text-Inhalt über Video oder Bild */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    color: #ffffff;
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    font-weight: 400;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.hero .subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #1c6bba;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 28px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #16528e;
+}
+
+.hero-product img {
+    max-height: 350px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 20px 30px rgba(0,0,0,0.5));
+    transform: translate(20px, 30px);
+}
+
+/* --- Quick Links Sektion (Mitte) --- */
+.quick-links-section {
+    padding: 60px 40px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.quick-links-section h2 {
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.links-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.link-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.link-item img {
+    height: 50px;
+    width: auto;
+    margin-bottom: 15px;
+}
+
+.link-item h3 {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 15px;
+    min-height: 40px;
+}
+
+.btn-secondary {
+    display: inline-block;
+    border: 1px solid #cccccc;
+    color: #262626;
+    text-decoration: none;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    background: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #f6f6f6;
+    border-color: #a6a6a6;
+}
+
+/* --- Spezifische Anpassung Women Section --- */
+.women-edition {
+    height: 55vh;
+}
+
+.chat-bubble {
+    position: absolute;
+    bottom: 30px;
+    right: 40px;
+    width: 50px;
+    height: 50px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.chat-bubble svg {
+    width: 100%;
+    height: 100%;
+    fill: #ffffff;
+}
+
+/* ==========================================================================
+   STYLING FÜR DIE DETAILS-SEITEN 
+   ========================================================================== */
+
+.nav-dark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 8% !important;
+    background: transparent;
+}
+
+.nav-dark .nav-icon svg {
+    fill: #262626;
+}
+
+.details-hero {
+    position: relative;
+    height: 80vh;
+    min-height: 600px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right center;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 8% 40px 8%;
+}
+
+/* Individuelle Hintergründe */
+.hero-men {
+    background-color: #576f8d69;
+}
+
+.hero-women {
+    background-color: #e1bfc43d; 
+}
+
+.hero-kids {
+    background-color: #d5e9f07e; 
+}
+
+.details-hero-content {
+    flex: 0 0 45%;
+    max-width: 550px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.details-title {
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: #262626;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.details-subtitle {
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: #262626;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    margin-bottom: 40px;
+}
+
+.details-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.btn-text-link {
+    color: #262626;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    transition: color 0.2s ease;
+}
+
+.btn-text-link:hover {
+    color: #1c6bba;
+}
+
+/* Der Container bleibt als Rahmen, aber wir erlauben "Ausbrüche" */
+.details-hero-product {
+    position: absolute; /* Ändere von flex zu absolute */
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 50%;
+    z-index: 1;
+    pointer-events: none; /* Damit man über das Bild klicken kann */
+}
+
+/* Das Bild wird jetzt an den rechten Rand "geklebt" */
+.details-hero-product img {
+    position: absolute;
+    bottom: 0;
+    right: -5%; /* Hier steuerst du, wie weit es "rausguckt" */
+    height: 90%; /* Dynamische Höhe basierend auf dem Hero */
+    width: auto;
+    filter: drop-shadow(-20px 20px 30px rgba(0,0,0,0.15));
+    -webkit-box-reflect: below -20px linear-gradient(transparent 70%, rgba(255, 255, 255, 0.3) 100%);
+}
+
+/* --- Individuelle Anpassung der Arme --- */
+
+/* MÄNNER: Etwas weniger weit raus */
+.hero-men .details-hero-product img {
+    right: 0%;
+    height: 120%;
+    width: auto;
+}
+
+/* FRAUEN: Weiter raus für den eleganten Schnitt */
+.hero-women .details-hero-product img {
+    right: 0%;
+    height: 130%;
+    width: auto;
+    top: 3px;
+}
+
+/* KINDER: Wir setzen es zurück auf zentriert/fest */
+.hero-kids .details-hero-product {
+    position: relative; /* Zurück auf normal */
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+.hero-kids .details-hero-product img {
+    position: relative;
+    right: 0;
+    bottom: 0;
+}
+
+/* --- Desktop (Großer Bildschirm) --- */
+@media (min-width: 1024px) {
+    .details-hero-product {
+        position: absolute;
+        right: 0;
+        top: 0;
+        height: 100%;
+        width: 70%;
+overflow: hidden;
+    }
+    .details-hero-product img {
+        position: absolute;
+        bottom: 0;
+        right: -5%; /* Nur hier der "Ausbruch"-Effekt */
+        height: 90%;
+    }
+}
+
+/* --- Mobile / Tablet (Kleiner Bildschirm) --- */
+@media (max-width: 1023px) {
+    .details-hero {
+        flex-direction: column; /* Text nach oben, Bild nach unten */
+        height: auto;
+        padding-top: 150px;
+    }
+    .details-hero-product {
+        position: relative; /* "Box" verlassen */
+        width: 100%;
+        height: auto;
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+    }
+    .details-hero-product img {
+        position: relative;
+        right: 0; /* Kein "Ausbruch" mehr */
+        height: 400px; /* Feste, gut sichtbare Größe */
+        width: auto;
+    }
+}
+
+.disclaimer {
+    font-size: 0.75rem;
+    color: #666666;
+    padding: 20px 8%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.tech-specs-section {
+    background-color: #ffffff;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+/* --- Desktop-Ansicht (Standard) --- */
+.specs-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+}
+
+.spec-item {
+    flex: 1;
+    text-align: center; /* Wichtig für die Zentrierung mobil */
+    padding: 0 20px;
+}
+
+.spec-value {
+    font-size: 3rem;
+    font-weight: 300;
+    color: #262626;
+    margin-bottom: 5px;
+}
+
+.spec-unit {
+    font-size: 1.4rem;
+    font-weight: 300;
+}
+
+.spec-label {
+    font-size: 0.85rem;
+    color: #666666;
+    text-transform: uppercase;
+}
+
+.spec-divider {
+    width: 1px;
+    height: 80px;
+    background-color: #cccccc;
+    transform: rotate(25deg);
+    margin: 0 40px;
+}
+
+
+@media (max-width: 768px) {
+    .specs-container {
+        flex-direction: column; 
+        gap: 40px;              
+        margin-bottom: 20px;
+    }
+
+    .spec-divider {
+        display: none;          
+    }
+
+    .spec-value {
+        font-size: 2.2rem;      
+    }
+}
+
+.btn-all-specs {
+    display: inline-flex;
+    align-items: center;
+    color: #262626;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: bold;
+}
+
+.btn-all-specs:hover {
+    color: #1c6bba;
+}
+
+/* --- Der weiße Abstandhalter nach den Sektionen --- */
+.section-spacer {
+    height: auto; /* Auf auto setzen, damit er sich dem Text anpasst */
+    background-color: #ffffff;
+    width: 100%;
+    padding: 20px 8%; /* Abstand links/rechts beibehalten */
+    display: flex;
+    justify-content: flex-start; /* Sorgt dafür, dass der Inhalt links startet */
+    align-items: center;
+}
+
+.spacer-text {
+    font-size: 0.6rem; 
+    font-weight: 200;
+    color: #979393;
+    letter-spacing: 0.5px;
+    line-height: 1.6;
+    max-width: 1000px;
+    margin: 0; /* Das 'auto' MUSS weg, sonst bleibt er mittig */
+    text-align: left;
+}
+
+/* --- Kacheln & Grid --- */
+.variants-section, .statement-section {
+    padding: 20px 8%;
+    background: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.variants-main-title { 
+    text-align: center; 
+    font-size: 2rem; 
+    font-weight: 300; 
+    margin-bottom: 40px; 
+}
+
+.variants-grid {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-title { font-size: 1.4rem; margin: 0 0 15px 0; }
+.card-text { font-size: 0.95rem; color: #4d4d4d; line-height: 1.6; margin-bottom: 25px; font-weight: 300; }
+.card-link { color: #000; text-decoration: none; font-weight: bold; }
+
+/* --- Statement Sektion --- */
+.statement-container {
+    display: flex;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    gap: 5%;
+    border-top: 1px solid #eee;
+    padding-top: 40px;
+}
+
+.statement-left { flex: 0 0 40%; text-align: left; }
+.statement-title { font-size: 2.3rem; font-weight: 300; line-height: 1.2; margin: 0; }
+.statement-right { flex: 0 0 55%; text-align: left; }
+.statement-text { font-size: 1.1rem; line-height: 1.6; font-weight: 300; margin-bottom: 15px; }
+
+.btn-more-text {
+    background: none; 
+    border: none; 
+    font-weight: bold; 
+    cursor: pointer;
+    display: inline-flex; 
+    align-items: center; 
+    gap: 5px; 
+    padding: 0;
+}
+
+@media (max-width: 768px) {
+    .statement-container {
+        flex-direction: column; /* Stapelt Left und Right untereinander */
+        gap: 20px;
+        padding-top: 20px;
+    }
+
+    .statement-left, .statement-right {
+        flex: 0 0 100%; /* Beide nehmen die volle Breite ein */
+    }
+
+    .statement-title {
+        font-size: 1.8rem; /* Etwas kleiner, damit der Titel nicht umbricht */
+        margin-bottom: 10px;
+    }
+
+    .statement-text {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+}
+
+/* ==========================================================================
+   BMW-STYLE FOOTER COMPACT
+   ========================================================================== */
+.main-footer {
+    background-color: #f6f6f6;
+    padding: 80px 8%;
+    font-family: Arial, sans-serif;
+    border-top: 1px solid #e6e6e6;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.footer-column {
+    flex: 1;
+}
+
+.main-footer h3 {
+    font-size: 1.6rem;
+    font-weight: 300;
+    color: #262626;
+    margin: 0 0 25px 0;
+    letter-spacing: -0.5px;
+}
+
+.main-footer .footer-sub-title {
+    margin-top: 45px;
+}
+
+.main-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-footer li {
+    margin-bottom: 16px;
+}
+
+.main-footer a {
+    color: #4d4d4d;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 300;
+    transition: color 0.2s ease;
+}
+
+.main-footer a:hover {
+    color: #000000;
+}
+
+/* --- Responsive Design (Mobile Optimierung) --- */
+@media (max-width: 992px) {
+    .links-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding-top: 100px;
+    }
+    .hero-product img {
+        max-height: 250px;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+    .main-footer .footer-sub-title {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .links-container {
+        grid-template-columns: 1fr;
+    }
+    .hero h1 { font-size: 2rem; }
+    .hero h2 { font-size: 1.6rem; }
+}
+
+.hero {
+    position: relative;
+    height: 55vh; /* Hier setzen wir die Höhe explizit fest */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Text linksbündig */
+    padding: 0 8%;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Schneidet das Video passend zu, ohne zu verzerren */
+    z-index: 0; /* Ganz hinten */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2; /* Text liegt über dem Video */
+    color: #ffffff;
+    max-width: 600px;
+}
+
+/* Spezifische Anpassung für Kids Edition */
+.kids-edition {
+    height: 55vh;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Sorgt dafür, dass das Produktbild in der Kids-Sektion rechtsbündig bleibt */
+.kids-edition .hero-product img {
+    transform: translate(40px, 30px); 
+}
+
+/* App-Leiste Styling */
+.app-banner {
+    background-color: #f3f3f3;
+    padding: 30px 8%;
+    border-top: 1px solid #e6e6e6;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.app-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.app-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.app-icon {
+    height: 30px;
+    width: auto;
+}
+
+.app-info p {
+    font-size: 1.1rem;
+    color: #262626;
+    font-weight: 400;
+}
+
+.app-link {
+    text-decoration: none;
+    color: #262626;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.app-link:hover {
+    color: #1c6bba;
+}
+
+/* --- Floating Chat Icon --- */
+.floating-chat-icon {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.2s ease;
+}
+
+.floating-chat-icon:hover {
+    transform: scale(1.1);
+}
+
+.floating-chat-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: #1c6bba;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* Das hier ist das Hover-Verhalten für die Linie */
+.floating-chat-icon:hover svg {
+    stroke: #1c6bba;
+    stroke-width: 2.5;
+}
+
+/* Styling für den Vorher/Nachher Vergleich */
+.comparison-section {
+    padding: 60px 8%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.comparison-title {
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 40px;
+}
+
+.comparison-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.comparison-item {
+    flex: 1;
+}
+
+.comparison-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Oder 0px für eckig */
+    margin-bottom: 15px;
+}
+
+.comparison-item p {
+    font-size: 1rem;
+    color: #666;
+    font-weight: 400;
+}
+
+/* Mobile Ansicht: Bilder untereinander */
+@media (max-width: 768px) {
+    .comparison-grid {
+        flex-direction: column;
+    }
+}
+
+/* Video-Container men gel details */
+.video-hero-full {
+    position: relative;
+    width: 100%;
+    height: 60vh; /* Anpassbar, je nach gewünschter Höhe */
+    overflow: hidden;
+}
+
+.bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 70% 50%;
+}
+
+/* Die halbtransparente Textbox im BMW-Stil */
+.video-overlay-box {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    background: rgba(32, 32, 32, 0.895);
+    padding: 40px;
+    color: #ffffff;
+    max-width: 450px;
+    font-family: 'Montserrat', Helvetica, Arial, sans-serif; /* Hier erzwingen wir die Schriftart */
+}
+
+.video-overlay-box h3 {
+    font-size: 1.8rem;
+    font-weight: 300; /* Dünnerer, eleganterer Schriftschnitt */
+    margin-bottom: 15px;
+    letter-spacing: -0.5px;
+}
+
+.video-overlay-box p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    font-weight: 300; /* Passend zur restlichen Seite */
+}
+
+.details-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    text-transform: none;
+}
+
+/*ml auswahl*/
+.product-showcase {
+    background-color: #ffffff;
+    padding: 80px 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+}
+
+.center-gel-image {
+    max-width: 400px;
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+.center-gel-image:hover {
+    transform: scale(1.10); /* Vergrößert die Dose um 5% beim Drüberfahren */
+    cursor: pointer;
+}
+
+.ml-selection {
+    text-align: center;
+}
+
+.ml-selection h3 {
+    font-weight: 300;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.ml-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.ml-btn {
+    padding: 10px 25px;
+    border: 1px solid #e6e6e6;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.ml-btn.active, .ml-btn:hover {
+    border-color: #1c6bba;
+    background-color: #f0f7ff;
+}
+
+.product-info-bar {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.product-name-line {
+    margin-bottom: 30px;
+}
+
+.product-name-line h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: #262626;
+    text-align: left; 
+}
+
+.bmw-divider {
+    border: 0;
+    height: 1px;
+    background: #cccccc;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Anpassung der ml-Überschrift passend zum BMW-Stil */
+.ml-selection h3 {
+    font-size: 1.5rem;
+    font-weight: 200;
+    color: #4d4d4d;
+    margin-bottom: 15px;
+}
+
+/*ml auswahl*/
+.ml-btn {
+    padding: 10px 25px;
+    border: 1px solid #e6e6e6;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Wenn der Button aktiv/ausgewählt ist */
+.ml-btn.active {
+    border-color: #1c6bba;
+    background-color: #1c6bba; /* Blaues BMW-Theme */
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* Optionale Anpassung: Heller grauer Hintergrund für den Herren-Bereich */
+.comparison-section:nth-of-type(even) {
+    background-color: #fffffff8;
+}
+
+.divider-container {
+    padding: 20px 8%; /* Abstand zum Inhalt oben und unten */
+    background-color: #ffffff;
+}
+
+.section-divider {
+    border: 0;
+    height: 1px;
+    background-color: #e6e6e6; /* Ein dezentes Hellgrau */
+    width: 100%;
+    margin: 0;
+}
+
+.full-width-image-section {
+    width: 100%;
+    padding: 0; /* Keine Ränder für das Bild */
+    margin-bottom: 40px; /* Abstand zur nächsten Sektion */
+}
+
+.full-width-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-caption {
+    padding: 15px 8%; /* Hält sich an dein 8%-Seiten-Layout */
+    background-color: #ffffff;
+}
+
+.image-caption p {
+    font-size: 0.7rem;    /* Kleiner und blass */
+    color: #979393;       /* Dein spezifisches Grau */
+    font-weight: 200;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+/* bild text text bild abschnitt*/
+.feature-row {
+    display: flex;
+    align-items: center;
+    gap: 60px; /* Abstand zwischen Text und Bild */
+    padding: 20px 8%;
+    background-color: #ffffff;
+}
+
+/* Zeile umkehren für das zweite Element */
+.feature-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.feature-content {
+    flex: 1;
+}
+
+.feature-image {
+    flex: 1;
+}
+
+.feature-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Für einen modernen Look */
+}
+
+/* Schrift-Anpassung für die neuen Feature-Sektionen */
+.feature-content h2 {
+    font-size: 2.3rem;        /* Gleiche Größe wie .statement-title */
+    font-weight: 300;         /* Dünne, elegante Schrift */
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #262626;           /* Dein Standard-Textton */
+    font-family: 'Montserrat', Helvetica, Arial, sans-serif;
+}
+
+.feature-content p {
+    font-size: 1.1rem;        /* Gleiche Größe wie .statement-text */
+    line-height: 1.6;
+    font-weight: 300;
+    color: #262626;
+    margin-bottom: 15px;
+    font-family: 'Montserrat', Helvetica, Arial, sans-serif;
+}
+
+/* Mobile Optimierung: Alles untereinander */
+@media (max-width: 768px) {
+    .feature-row, .feature-row.reverse {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 8%;
+    }
+}
+
+/* Styling für den Video-Container statt Bild-Container */
+.feature-video {
+    flex: 1;
+    overflow: hidden;
+}
+
+.feature-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Schneidet das Video passend zu, ohne zu verzerren */
+    display: block;
+}
+
+.footer-bottom {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    border-top: 1px solid #e6e6e6;
+    padding-top: 40px;
+    display: flex;
+    flex-direction: column; /* Erzwingt, dass Social Icons oben und Meta unten sind */
+    align-items: center;    /* Zentriert alles mittig */
+    text-align: center;
+}
+
+.social-icons {
+    margin-bottom: 20px; /* Abstand zwischen Icons und Text */
+    display: flex;
+    gap: 20px;
+}
+
+.footer-meta {
+    display: flex;
+    flex-wrap: wrap; /* Erlaubt Umbruch bei schmalen Bildschirmen */
+    justify-content: center;
+    gap: 15px 20px; /* Horizontale und vertikale Abstände */
+    font-size: 0.8rem;
+    color: #4d4d4d;
+    max-width: 900px; /* Damit der Text nicht zu breit wird */
+}
+
+.social-icons svg {
+    width: 24px;
+    height: 24px;
+    fill: #2b79d9;
+}
+
+.social-icons a {
+    transition: opacity 0.2s ease;
+}
+
+.social-icons a:hover {
+    opacity: 0.6; /* Die Icons werden beim Drüberfahren leicht transparent */
+}
+
+.footer-meta a {
+    text-decoration: none;
+    color: #4d4d4d;
+}
+
+.footer-meta a:hover {
+    color: #0e5fd8;
+}
+.btn-product-buy {
+    display: inline-block;
+    background-color: #1c6bba; /* BMW Blau */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 40px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 30px; /* Abstand zur Auswahl */
+    transition: background-color 0.2s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.btn-product-buy:hover {
+    background-color: #16528e; /* Etwas dunkleres Blau beim Hovern */
+}
+.nav-right {
+    display: flex;
+    gap: 25px; /* Etwas mehr Abstand */
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #262626; /* Dunkelgrau für deinen hellen Hintergrund */
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+/* Nur auf dem Desktop die Links anzeigen */
+@media (min-width: 769px) {
+    .burger-menu { display: none; } /* Burger-Icon auf Desktop ausblenden */
+}
+
+/* Auf dem Handy die Links ausblenden, Burger-Menü zeigen */
+@media (max-width: 768px) {
+    .nav-link { display: none !important; }
+    .burger-menu { display: block !important; }
+}
